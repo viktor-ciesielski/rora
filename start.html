@@ -30,8 +30,6 @@
   #start-hero{padding-top:clamp(130px,20vw,180px);padding-bottom:20px;max-width:780px}
   .kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--v1);font-weight:700;margin-bottom:16px}
   h1{font-size:clamp(36px,6vw,72px);font-weight:800;letter-spacing:-.03em;line-height:1.03}
-  .lede{margin-top:22px;max-width:560px;font-size:clamp(15px,1.7vw,18px);line-height:1.65;color:#CFC7C4}
-  .lede-note{margin-top:12px;font-size:14.5px;font-weight:600;color:var(--muted)}
 
   .reveal{opacity:0;transform:translateY(38px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
@@ -124,8 +122,6 @@
   <section id="start-hero" class="reveal">
     <div class="kicker">Start a project</div>
     <h1>Tell me about your business.</h1>
-    <p class="lede">This is low-commitment: I build your first project for free — work included, you only ever cover hosting. No contracts, no pressure, just a quick look at whether we're a fit.</p>
-    <p class="lede-note">Two fields and a sentence is plenty — I'll ask the rest when I reply.</p>
   </section>
 
   <section id="intake">
@@ -161,7 +157,7 @@
         </div>
         <div class="field full">
           <label for="f-message">What do you need? <span class="req">*</span></label>
-          <textarea id="f-message" name="message" required placeholder="A website, an app, a booking system — whatever it is, a sentence is enough to start."></textarea>
+          <textarea id="f-message" name="message" required placeholder="Website, app, or booking system. Describe what you need."></textarea>
         </div>
       </div>
       <div class="form-foot">
@@ -177,17 +173,17 @@
       <div class="step">
         <div class="num">01</div>
         <h3>I reply within a day.</h3>
-        <p>You'll hear back from me personally, not a form response — usually the same day.</p>
+        <p>You hear back from me directly.</p>
       </div>
       <div class="step">
         <div class="num">02</div>
         <h3>A quick call.</h3>
-        <p>15–20 minutes to understand your business, what you need, and whether it's a good fit.</p>
+        <p>15–20 minutes to discuss your business and what you need.</p>
       </div>
       <div class="step">
         <div class="num">03</div>
         <h3>A design direction.</h3>
-        <p>I put something in front of you to react to — real design, no cost, no obligation.</p>
+        <p>Built for your business, not a template.</p>
       </div>
     </div>
   </section>
@@ -238,7 +234,7 @@ form.addEventListener('submit', e=>{
     data.message || '—'
   ].join('\n');
   window.location.href=`mailto:rora.make@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  msg.textContent="Opening your email app with everything filled in — just hit send. If nothing opens, email rora.make@gmail.com directly.";
+  msg.textContent="Your email app should open with this filled in — send it from there. If it doesn't open, email rora.make@gmail.com directly.";
   msg.classList.add('show');
 });
 </script>

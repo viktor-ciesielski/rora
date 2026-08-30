@@ -86,6 +86,15 @@
   #about p{margin-top:20px;color:#CFC7C4;font-size:16.5px;line-height:1.7}
   .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
   .pill{font-size:12px;letter-spacing:.06em;padding:9px 15px;border:1px solid var(--hair);border-radius:100px;color:#DDD3D0}
+  .about-card{border:1px solid var(--hair);border-radius:22px;padding:34px;
+    background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0))}
+  .about-card .kicker{margin-bottom:22px}
+  .about-steps{list-style:none;display:flex;flex-direction:column;gap:22px}
+  .about-steps li{display:flex;gap:16px;align-items:baseline}
+  .about-steps .n{flex:none;font-size:14px;font-weight:800;letter-spacing:.1em;
+    color:transparent;background:linear-gradient(90deg,var(--v1),var(--v2));-webkit-background-clip:text;background-clip:text}
+  .about-steps h4{font-size:16px;font-weight:700;letter-spacing:-.01em}
+  #about .about-steps p{margin-top:4px;font-size:14.5px;color:#C4BAB6;line-height:1.55}
 
   /* CONTACT */
   #contact{padding:130px clamp(20px,7vw,120px) 90px;text-align:center;position:relative;z-index:6}
@@ -224,9 +233,22 @@
         </div>
       </div>
       <div class="reveal" style="transition-delay:.1s">
-        <div style="border:1px solid var(--hair);border-radius:22px;padding:34px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0))">
-          <div style="font-size:44px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,var(--v1),var(--v2));-webkit-background-clip:text;background-clip:text;color:transparent">Free to start.</div>
-          <p style="margin-top:14px;color:#CFC7C4;line-height:1.65">Building my portfolio means I'll build your first project at no cost for the work — you only cover hosting. A real, live product for your business, and a case study for me.</p>
+        <div class="about-card">
+          <div class="kicker">How It Works</div>
+          <ol class="about-steps">
+            <li>
+              <span class="n">01</span>
+              <div><h4>Design</h4><p>Built for your business, not a template.</p></div>
+            </li>
+            <li>
+              <span class="n">02</span>
+              <div><h4>Build</h4><p>Coded by hand. Production-ready.</p></div>
+            </li>
+            <li>
+              <span class="n">03</span>
+              <div><h4>Launch</h4><p>Hosting set up and handed to you.</p></div>
+            </li>
+          </ol>
         </div>
       </div>
     </div>
